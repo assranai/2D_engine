@@ -3,7 +3,7 @@ import { World } from '../physics/world';
 import { RigidBody, BodyType } from '../physics/rigidbody';
 import { Polygon, Circle } from '../physics/shapes';
 import { Vector2 } from '../physics/math2d';
-import { WheelJoint, RevoluteJoint, DistanceJoint } from '../physics/solver';
+import { WheelJoint, DistanceJoint } from '../physics/solver';
 
 /**
  * 车辆场景 - 演示 WheelJoint 车轮约束

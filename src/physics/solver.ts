@@ -565,9 +565,7 @@ export class WeldJoint extends Constraint {
     public localAnchorA: Vector2,
     public localAnchorB: Vector2
   ) {
-    super(bodyA, bodyA);
-    // 不应该调用两次 super，让我用 bodyB 
-    // 实际上约束基类只关心两个 body，让我们重新设置
+    super(bodyA, bodyB);  // Fixed: use both bodyA and bodyB
     this.bodyA = bodyA;
     this.bodyB = bodyB;
     this.referenceAngle = bodyB.transform.rotation - bodyA.transform.rotation;
